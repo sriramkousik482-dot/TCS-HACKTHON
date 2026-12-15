@@ -1,0 +1,21 @@
+raw_customer_id,customer_first_name,session_id,product,category,cart_value_inr,pages_viewed,time_on_checkout_sec,pincode,delivery_eta_days,payment_method,payment_status,order_status
+rahul.sharma@email.com,Rahul,SES_901,UltraBook Pro 14 Laptop,Electronics,74999,6,145,500081,6,UPI,Failed (Gateway Timeout),Abandoned at Payment
+priya.nair@email.com,Priya,SES_902,Merino Wool Blazer (Slim Fit),Apparel,6499,9,210,560001,2,Credit Card,Not Attempted,Abandoned at Cart
+arjun.reddy@email.com,Arjun,SES_903,Ergonomic Mesh Office Chair,Furniture,14500,4,95,522502,5,NetBanking,Not Attempted,Abandoned at Shipping
+sneha.patel@email.com,Sneha,SES_904,Noise Cancelling Earbuds X2,Electronics,4999,3,35,400001,1,UPI,Success,Completed
+vikram.singh@email.com,Vikram,SES_905,Smart Fitness Watch Gen 5,Wearables,11999,5,60,110001,2,Card,Success,Delivered (Post-Purchase Risk)
+ananya.das@email.com,Ananya,SES_906,4K DSLR Mirrorless Camera,Electronics,88000,11,180,700016,4,Credit Card EMI,Failed (Bank Auth Declined),Abandoned at Payment
+rohan.verma@email.com,Rohan,SES_907,Running Shoes AirGlide Pro,Footwear,4299,10,165,411001,2,UPI,Not Attempted,Abandoned at Cart
+kavita.menon@email.com,Kavita,SES_908,Solid Teakwood Coffee Table,Furniture,18999,5,130,682001,7,Debit Card,Not Attempted,Abandoned at Shipping
+aditya.joshi@email.com,Aditya,SES_909,Gaming Monitor 27-inch 165Hz,Electronics,24500,7,155,380009,3,UPI,Failed (UPI Bank Server Down),Abandoned at Payment
+meera.iyer@email.com,Meera,SES_910,Silk Banarasi Festive Saree,Apparel,9800,12,240,600004,3,NetBanking,Not Attempted,Abandoned at Cart
+siddharth.rao@email.com,Siddharth,SES_911,Espresso Coffee Machine Pro,Appliances,21999,4,45,500033,2,Credit Card,Success,Completed
+neha.kapoor@email.com,Neha,SES_912,Robot Vacuum Cleaner S7,Appliances,29999,6,80,122002,2,UPI,Success,Delivered (Post-Purchase Risk)
+karthik.subramanian@email.com,Karthik,SES_913,Split Inverter AC 1.5 Ton,Appliances,39500,5,175,641002,6,Credit Card EMI,Failed (Card Limit / EMI Error),Abandoned at Payment
+divya.krishnan@email.com,Divya,SES_914,Orthopedic Memory Foam Mattress,Furniture,16499,6,115,530003,6,UPI,Not Attempted,Abandoned at Shipping
+manish.gupta@email.com,Manish,SES_915,Mechanical Wireless Keyboard,Electronics,5499,3,28,201301,1,UPI,Success,Completed
+pooja.deshmukh@email.com,Pooja,SES_916,Structured Leather Tote Bag,Accessories,3899,9,190,400050,2,Debit Card,Not Attempted,Abandoned at Cart
+varun.malhotra@email.com,Varun,SES_917,Flagship 5G Smartphone 256GB,Electronics,64999,8,160,110016,2,UPI,Failed (Payment App Timeout),Abandoned at Payment
+shreya.bose@email.com,Shreya,SES_918,Air Fryer Digital 5L,Appliances,7499,4,40,700064,2,Credit Card,Success,Completed
+nikhil.kulkarni@email.com,Nikhil,SES_919,Standing Desk Electric Frame,Furniture,22500,5,140,411014,5,NetBanking,Not Attempted,Abandoned at Shipping
+tanya.choudhury@email.com,Tanya,SES_920,Wireless Over-Ear Headphones,Electronics,15999,4,55,560034,2,Credit Card,Success,Delivered (Post-Purchase Risk)

@@ -1,0 +1,82 @@
+[
+  {
+    "session_id": "SES_901",
+    "chat_transcript": "Tried paying via UPI twice, money didn't debit, order stuck. Also 6 days delivery is too late for my trip."
+  },
+  {
+    "session_id": "SES_902",
+    "chat_transcript": "Is size M true to chest size 40? Reviews say it runs tight. Don't want return hassle."
+  },
+  {
+    "session_id": "SES_903",
+    "chat_transcript": "Why is there an extra Rs. 999 shipping fee added at the final step?"
+  },
+  {
+    "session_id": "SES_904",
+    "chat_transcript": "No chat interaction."
+  },
+  {
+    "session_id": "SES_905",
+    "chat_transcript": "The strap clasp feels loose after 2 days of delivery. How do I get just the strap replaced without returning the watch?"
+  },
+  {
+    "session_id": "SES_906",
+    "chat_transcript": "No-cost EMI option isn't applying on my HDFC card at checkout."
+  },
+  {
+    "session_id": "SES_907",
+    "chat_transcript": "Confused between UK 9 and UK 10 for wide feet—does this shoe have free size exchange?"
+  },
+  {
+    "session_id": "SES_908",
+    "chat_transcript": "7 days delivery to Kochi is way too slow and Rs. 1200 bulky shipping charge wasn't shown on the product page."
+  },
+  {
+    "session_id": "SES_909",
+    "chat_transcript": "UPI payment failed with bank server error at checkout. Can I pay via Cash on Delivery or split payment?"
+  },
+  {
+    "session_id": "SES_910",
+    "chat_transcript": "Does this include a matching blouse piece and what are the exact fabric care instructions? Product description is unclear."
+  },
+  {
+    "session_id": "SES_911",
+    "chat_transcript": "No chat interaction."
+  },
+  {
+    "session_id": "SES_912",
+    "chat_transcript": "The side brush attachment is missing from the box after delivery. Please send the missing part instead of a full return."
+  },
+  {
+    "session_id": "SES_913",
+    "chat_transcript": "My 6-month EMI transaction got declined twice at the payment gateway. Also is installation included before the 6-day delivery?"
+  },
+  {
+    "session_id": "SES_914",
+    "chat_transcript": "Unexpected shipping fee added at checkout and 6-day delivery ETA doesn't specify if doorstep installation is included."
+  },
+  {
+    "session_id": "SES_915",
+    "chat_transcript": "No chat interaction."
+  },
+  {
+    "session_id": "SES_916",
+    "chat_transcript": "Can this fit a 15-inch laptop? Dimensions in the product specs are unclear."
+  },
+  {
+    "session_id": "SES_917",
+    "chat_transcript": "Payment timed out while redirecting to GPay/UPI for Rs. 64,999. Afraid to retry in case it double charges."
+  },
+  {
+    "session_id": "SES_918",
+    "chat_transcript": "No chat interaction."
+  },
+  {
+    "session_id": "SES_919",
+    "chat_transcript": "Shipping fee of Rs. 850 popped up only on the final checkout screen and 5 days delivery is too slow."
+  },
+  {
+    "session_id": "SES_920",
+    "chat_transcript": "The left ear cushion is slightly detached out of the box. Can you send a replacement earpad pair?"
+  }
+]
